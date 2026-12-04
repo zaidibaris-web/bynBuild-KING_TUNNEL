@@ -1,0 +1,16 @@
+name: mytunnel
+description: My Tunnel VPN
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  flutter_v2ray: ^1.0.10
+  url_launcher: ^6.3.0
+  share_plus: ^10.0.0
+  crypto: ^3.0.3
+flutter:
+  uses-material-design: true
